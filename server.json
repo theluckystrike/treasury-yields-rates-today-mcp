@@ -3,7 +3,7 @@
   "name": "io.github.theluckystrike/treasury-yields-rates-today-mcp",
   "title": "Treasury Yields and Rates Today MCP",
   "description": "US Treasury yields and rates today: yield curve, 10-year, spreads, T-bill rates, TIPS real yields.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "repository": {
     "url": "https://github.com/theluckystrike/treasury-yields-rates-today-mcp",
     "source": "github"
@@ -13,5 +13,6 @@
       "type": "streamable-http",
       "url": "https://treasury-yields-rates-today-mcp.lipmichal.workers.dev/mcp"
     }
-  ]
+  ],
+  "websiteUrl": "https://www.mcpstamp.com/free-servers/treasury-yields-rates-today-mcp/"
 }
